@@ -1,0 +1,5 @@
+{
+  "name": "Excel Address Enhancer",
+  "description": "An intelligent tool to process Excel files, combining partial address data (like postal codes and complements) into complete, verified addresses using a free postal code API.",
+  "requestFramePermissions": []
+}
